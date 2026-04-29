@@ -1,8 +1,22 @@
-# isoFocus
+<div align="center">
+  <img src="src-tauri/icons/icon.png" width="86" height="86" alt="isoFocus icon" />
 
-isoFocus is a clean glassmorphism schedule widget for Ubuntu desktops. It is built with Tauri 2, Next.js 14 App Router, Tailwind CSS, Framer Motion, and Lucide icons.
+  # isoFocus
 
-The goal is not to feel like a normal app window. The widget is transparent, borderless, fixed-size, always placed below regular windows where the desktop allows it, and managed by a user-level systemd service so only one instance runs.
+  **A ready-to-use Ubuntu desktop schedule widget.**
+
+  Clean calendar. Upcoming exams and projects. Always on your home screen.
+
+  <p>
+    <strong>Tauri 2</strong> · <strong>Next.js 14</strong> · <strong>Tailwind CSS</strong> · <strong>Framer Motion</strong>
+  </p>
+</div>
+
+---
+
+isoFocus is a minimal desktop widget for Ubuntu that keeps your schedule visible without feeling like a normal app window. It is transparent, borderless, fixed-size, hidden from the taskbar where the desktop allows it, and managed by a user-level systemd service so only one instance runs.
+
+It is designed to be installed once, started at login, and left on the desktop as a small focus dashboard for exams, projects, and deadlines.
 
 ## Features
 
@@ -508,4 +522,3 @@ The visual style uses:
 - Small motion transitions for entry and list changes.
 
 The widget intentionally avoids heavy dashboards and large panels. It is meant to sit quietly on the desktop and answer one question quickly: what is coming up, and how much time is left?
-
