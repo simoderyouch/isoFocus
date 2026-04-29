@@ -1,0 +1,26 @@
+[
+  {
+    "id": "calculus-final",
+    "name": "Calculus Final",
+    "type": "exam",
+    "date": "2026-05-03"
+  },
+  {
+    "id": "systems-report",
+    "name": "Systems Report",
+    "type": "project",
+    "date": "2026-05-11"
+  },
+  {
+    "id": "database-practical",
+    "name": "Database Practical",
+    "type": "exam",
+    "date": "2026-05-19"
+  },
+  {
+    "id": "portfolio-defense",
+    "name": "Portfolio Defense",
+    "type": "project",
+    "date": "2026-06-02"
+  }
+]

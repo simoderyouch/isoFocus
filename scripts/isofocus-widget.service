@@ -1,0 +1,15 @@
+[Unit]
+Description=isoFocus desktop schedule widget
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/edder/Documents/isoFocus
+ExecStartPre=/usr/bin/sh -c '/usr/bin/pkill -x isofocus || true'
+ExecStart=/home/edder/Documents/isoFocus/scripts/isofocus-widget.sh
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

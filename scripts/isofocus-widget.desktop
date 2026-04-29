@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=isoFocus Widget
+Comment=Launch the isoFocus desktop schedule widget
+Exec=/home/edder/Documents/isoFocus/scripts/isofocus-widget.sh
+Icon=calendar
+Terminal=false
+Categories=Utility;
+X-GNOME-Autostart-enabled=true
